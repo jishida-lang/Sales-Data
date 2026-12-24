@@ -23,6 +23,7 @@ Power Query Editor, Close and Apply
   * X-axis-Product,Y-axis-Count of OrderID,Title-Top 5 Products.
 - Created a Line Chart to show the profit trend over time.
   * X-axis-Oderdate,Y-axis-Sum of Profit,Title- Profit Over Time.
+    ![Dashboardoverview](images/Dashboardoverview.png)
 # Q3: DAX Calculations
 - Created a Calculated Table named EastRegionOrders that filters and displays only the orders from the East region.
 `EastRegionOrders=FILTER(SalesData_1000Rows_WithIssues_copy,SalesData_1000Rows_WithIssues_copy[Region]="East")`
@@ -30,4 +31,5 @@ Power Query Editor, Close and Apply
 `Profit Cost Different = SalesData_1000Rows_WithIssues_copy[Profit]-SalesData_1000Rows_WithIssues_copy[Cost]`
 - Created a Calculated Measure to find the total profit earned. Name it TotalProfit.
 `Total Profit = SUM(SalesData_1000Rows_WithIssues_copy[Profit])`
+
 
